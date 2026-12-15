@@ -1,0 +1,13 @@
+brew "git"
+brew "fastfetch"
+brew "btop"
+brew "neovim"
+brew "lolcat"
+brew "tmux"
+
+cask "visual-studio-code"
+cask "brave-browser"
+cask "spotify"
+cask "obs"
+cask "obsidian"
+cask "vlc"
